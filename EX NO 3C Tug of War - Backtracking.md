@@ -37,8 +37,8 @@ Constraints:
 ## Program:
 ```java
 /*
-Developed by: NIKESH KUMAR C
-Register Number:  212223040132
+Developed by: kiranbalaji H
+Register Number:  212223040096
 */
 import java.util.Scanner;
 
