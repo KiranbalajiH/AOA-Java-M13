@@ -40,8 +40,8 @@ Explanation: One possible way is : left -> down -> left -> down -> right -> down
 ## Program:
 ```java
 /*
-Developed by: NIKESH KUMAR C
-Register Number:  212223040132
+Developed by: kiranbalaji h
+Register Number:  212223040096
 */
 import java.util.*;
 
