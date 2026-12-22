@@ -42,8 +42,8 @@ If there is no solution to the problem  print  "Solution does not exist"
 ## Program:
 ```java
 /*
-Developed by: NIKESH KUMAR C
-Register Number:  212223040132
+Developed by: kiranbalaji h
+Register Number:  212223040096
 */
 import java.util.Scanner;
 
